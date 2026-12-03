@@ -700,5 +700,25 @@
     "identityReview": "pending",
     "modifications": "Wikimedia thumbnail resized; no intentional edits",
     "instagram": "rhettandlink"
+  },
+  "india-creators-men-3": {
+    "path": "/portraits/india-creators-men-3.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ashish_Chanchlani_at_the_special_screening_of_Men_in_Black_International_(cropped).jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Bollywood Hungama",
+    "title": "Ashish Chanchlani at the special screening of Men in Black International (cropped).jpg",
+    "identityReview": "pending",
+    "modifications": "Wikimedia thumbnail or original; no intentional edits"
+  },
+  "india-creators-men-5": {
+    "path": "/portraits/india-creators-men-5.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Harsh_Beniwal_and_Shivangi_Joshi_promoting_Heart_Beats_series_(cropped).png",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Bollywood Hungama",
+    "title": "Harsh Beniwal and Shivangi Joshi promoting Heart Beats series (cropped).png",
+    "identityReview": "pending",
+    "modifications": "Wikimedia thumbnail or original; no intentional edits"
   }
 }
