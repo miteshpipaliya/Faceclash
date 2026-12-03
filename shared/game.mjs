@@ -1,0 +1,4 @@
+export function shuffle(items,random=Math.random){const a=[...items];for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+export function createGame(ids,limit=20,random=Math.random){const deck=shuffle([...new Set(ids)],random).slice(0,limit);if(deck.length<2)throw Error("Not enough candidates");return {pair:deck.slice(0,2),remaining:deck.slice(2),round:1,streak:0,lastWinner:null,champion:null};}
+export function advance(state,winner,round){if(state.champion||round!==state.round||!state.pair.includes(winner))throw Error("Invalid or stale vote");const streak=state.lastWinner===winner?state.streak+1:1;const [next,...remaining]=state.remaining;return {...state,streak,lastWinner:winner,round:state.round+1,remaining,pair:next?state.pair.map(id=>id===winner?id:next):state.pair,champion:next?null:winner};}
+export function elo(a,b,k=32){return k*(1-1/(1+10**((b-a)/400)));}
