@@ -1,0 +1,31 @@
+name: Import licensed starter portraits
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/import-images.mjs'
+      - '.github/workflows/import-portraits.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: faceclash-catalog-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/import-images.mjs
+      - name: Save licensed photos and report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/portraits public/catalog-images.json image-import-report.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Import reusable Commons portraits and attribution"
+          git push origin HEAD:main
