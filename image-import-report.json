@@ -1,0 +1,261 @@
+{
+  "imported": 39,
+  "total": 90,
+  "failures": [
+    {
+      "id": "bollywood-women-1",
+      "name": "Janhvi Kapoor",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "bollywood-women-2",
+      "name": "Deepika Padukone",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "bollywood-women-3",
+      "name": "Alia Bhatt",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "bollywood-women-4",
+      "name": "Katrina Kaif",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "bollywood-women-7",
+      "name": "Kriti Sanon",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-women-1",
+      "name": "Jenna Ortega",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-women-2",
+      "name": "Zendaya",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-women-4",
+      "name": "Margot Robbie",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-women-5",
+      "name": "Scarlett Johansson",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-women-6",
+      "name": "Ana de Armas",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-women-8",
+      "name": "Anne Hathaway",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-women-9",
+      "name": "Natalie Portman",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-women-10",
+      "name": "Elizabeth Olsen",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-men-1",
+      "name": "Timothée Chalamet",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-men-2",
+      "name": "Tom Holland",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-men-3",
+      "name": "Chris Hemsworth",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-men-4",
+      "name": "Henry Cavill",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-men-5",
+      "name": "Ryan Gosling",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-men-6",
+      "name": "Michael B. Jordan",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-men-7",
+      "name": "Robert Pattinson",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-men-8",
+      "name": "Keanu Reeves",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-men-9",
+      "name": "Pedro Pascal",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "hollywood-men-10",
+      "name": "Tom Cruise",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "south-women-2",
+      "name": "Samantha Ruth Prabhu",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "south-women-4",
+      "name": "Sai Pallavi",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "south-women-5",
+      "name": "Trisha Krishnan",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "south-women-7",
+      "name": "Kajal Aggarwal",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "south-women-9",
+      "name": "Keerthy Suresh",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "south-men-3",
+      "name": "Ram Charan",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "india-creators-women-3",
+      "name": "Dolly Singh",
+      "reason": "No unambiguous free page image"
+    },
+    {
+      "id": "india-creators-women-4",
+      "name": "Komal Pandey",
+      "reason": "No unambiguous free page image"
+    },
+    {
+      "id": "india-creators-women-7",
+      "name": "Srishti Dixit",
+      "reason": "No unambiguous free page image"
+    },
+    {
+      "id": "india-creators-women-8",
+      "name": "Niharika NM",
+      "reason": "No unambiguous free page image"
+    },
+    {
+      "id": "india-creators-women-9",
+      "name": "Aashna Shroff",
+      "reason": "No unambiguous free page image"
+    },
+    {
+      "id": "india-creators-women-10",
+      "name": "Masoom Minawala",
+      "reason": "No unambiguous free page image"
+    },
+    {
+      "id": "india-creators-men-3",
+      "name": "Ashish Chanchlani",
+      "reason": "No unambiguous free page image"
+    },
+    {
+      "id": "india-creators-men-4",
+      "name": "Amit Bhadana",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "india-creators-men-5",
+      "name": "Harsh Beniwal",
+      "reason": "No unambiguous free page image"
+    },
+    {
+      "id": "india-creators-men-7",
+      "name": "Zakir Khan",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "india-creators-men-8",
+      "name": "Ranveer Allahbadia",
+      "reason": "No unambiguous free page image"
+    },
+    {
+      "id": "india-creators-men-10",
+      "name": "Abhishek Upmanyu",
+      "reason": "No unambiguous free page image"
+    },
+    {
+      "id": "global-creators-1",
+      "name": "Marques Brownlee",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "global-creators-2",
+      "name": "Jimmy Donaldson",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "global-creators-3",
+      "name": "Lilly Singh",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "global-creators-4",
+      "name": "Emma Chamberlain",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "global-creators-5",
+      "name": "Zach King",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "global-creators-6",
+      "name": "Khaby Lame",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "global-creators-7",
+      "name": "Liza Koshy",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "global-creators-8",
+      "name": "Rhett McLaughlin",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "global-creators-9",
+      "name": "Link Neal",
+      "reason": "Unexpected image host"
+    },
+    {
+      "id": "global-creators-10",
+      "name": "Jacksepticeye",
+      "reason": "Unexpected image host"
+    }
+  ]
+}
