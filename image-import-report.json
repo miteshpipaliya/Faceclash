@@ -1,82 +1,7 @@
 {
-  "imported": 61,
+  "imported": 81,
   "total": 90,
   "failures": [
-    {
-      "id": "bollywood-women-7",
-      "name": "Kriti Sanon",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "hollywood-women-1",
-      "name": "Jenna Ortega",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "hollywood-women-2",
-      "name": "Zendaya",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "hollywood-women-4",
-      "name": "Margot Robbie",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "hollywood-women-5",
-      "name": "Scarlett Johansson",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "hollywood-women-8",
-      "name": "Anne Hathaway",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "hollywood-women-9",
-      "name": "Natalie Portman",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "hollywood-men-1",
-      "name": "Timothée Chalamet",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "hollywood-men-2",
-      "name": "Tom Holland",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "hollywood-men-8",
-      "name": "Keanu Reeves",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "hollywood-men-9",
-      "name": "Pedro Pascal",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "south-women-2",
-      "name": "Samantha Ruth Prabhu",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "south-women-4",
-      "name": "Sai Pallavi",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "south-women-5",
-      "name": "Trisha Krishnan",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "south-women-7",
-      "name": "Kajal Aggarwal",
-      "reason": "Image exceeds size limit after optimization"
-    },
     {
       "id": "india-creators-women-3",
       "name": "Dolly Singh",
@@ -121,31 +46,6 @@
       "id": "india-creators-men-10",
       "name": "Abhishek Upmanyu",
       "reason": "No unambiguous free page image"
-    },
-    {
-      "id": "global-creators-2",
-      "name": "Jimmy Donaldson",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "global-creators-3",
-      "name": "Lilly Singh",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "global-creators-4",
-      "name": "Emma Chamberlain",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "global-creators-7",
-      "name": "Liza Koshy",
-      "reason": "Image exceeds size limit after optimization"
-    },
-    {
-      "id": "global-creators-10",
-      "name": "Jacksepticeye",
-      "reason": "Image exceeds size limit after optimization"
     }
   ]
 }
