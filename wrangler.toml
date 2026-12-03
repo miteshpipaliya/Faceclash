@@ -5,6 +5,8 @@ compatibility_date = "2026-06-01"
 WEB_ORIGIN = "http://localhost:5173"
 FIREBASE_PROJECT_ID = ""
 MEDIA_ENABLED = "false"
+MEDIA_ROOM_CAP = "50"
+MEDIA_MONTHLY_ROOM_CAP = "600"
 [[d1_databases]]
 binding = "DB"
 database_name = "faceclash"

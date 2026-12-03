@@ -1,6 +1,8 @@
 name: Validate FaceClash
 on:
   push:
+    branches: [main, media-integration]
+  pull_request:
     branches: [main]
   workflow_dispatch:
 permissions:
@@ -17,4 +19,5 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: node --check worker/index.mjs
+      - run: node --check worker/media.mjs
       - run: node --check scripts/import-images.mjs
